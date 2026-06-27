@@ -1,0 +1,62 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt-a": "workspace::ToggleLeftDock",
+      "alt-p": "tab_switcher::OpenInActivePane",
+      "ctrl-k h": "workspace::ActivatePaneLeft",
+      "ctrl-k j": "workspace::ActivatePaneDown",
+      "ctrl-k k": "workspace::ActivatePaneUp",
+      "ctrl-k l": "workspace::ActivatePaneRight",
+      "ctrl-shift--": "pane::SplitDown",
+      "alt-w": "pane::CloseActiveItem",
+      "alt-i": "agents_sidebar::ToggleThreadSwitcher"
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-v": "editor::Paste"
+    },
+  },
+  {
+    "context": "Terminal",
+    "bindings": {
+      "ctrl-v": "terminal::Paste"
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "j k": "vim::NormalBefore",
+      "ctrl-l": ["workspace::SendKeystrokes", "escape l a"],
+    },
+  },
+  {
+    "context": "Editor && vim_mode == insert && showing_completions",
+    "bindings": {
+      "]": "editor::ContextMenuNext",
+    },
+  },
+  {
+    "context": "Picker",
+    "bindings": {
+      "]": "menu::SelectNext",
+      "[": "menu::SelectPrevious",
+    },
+  },
+  {
+    "context": "Editor && vim_mode == normal",
+    "bindings": {
+      "alt-j": "editor::MoveLineDown",
+      "alt-k": "editor::MoveLineUp",
+      "alt-shift-j": "editor::DuplicateLineDown",
+    },
+  },
+  {
+    "context": "VimControl",
+    "bindings": {
+      "ctrl-b": null,
+    },
+  },
+]
